@@ -57,7 +57,7 @@ The program generates a detailed receipt showing all charges and the final total
 
 ## 🔴 Video Demo
 
-[Watch the Demo](compressed_pythonpizzacalcdemo.mp4)
+https://github.com/user-attachments/assets/ee2a10d6-bb27-4326-8c5f-98aa4b8279a3
 
 ## What I've Learned
 
